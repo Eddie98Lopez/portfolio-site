@@ -39,6 +39,8 @@ async function page() {
                 alt=" "
                 src="/api/media/file/head-1.png"
                 fill
+                sizes="(min-width: 1024px) 480px, 320px"
+                preload
                 objectPosition="center"
                 className="drop-shadow-lg drop-shadow-black/50 dark:drop-shadow-black/70 dark:drop-shadow-xl object-cover"
               />
@@ -161,6 +163,7 @@ async function page() {
                     fill
                     alt="resume"
                     src={'/api/media/file/document.png'}
+                    sizes="(min-width: 1024px) 480px, 320px"
                     className="object-cover drop-shadow-lg  drop-shadow-black/50 "
                   />
                 </div>
@@ -174,6 +177,7 @@ async function page() {
                   <Image
                     fill
                     alt="envelope"
+                    sizes="(min-width: 1024px) 480px, 320px"
                     src={'/api/media/file/message.png'}
                     className="object-cover drop-shadow-lg  drop-shadow-black/50 object-cover scale-77"
                   />

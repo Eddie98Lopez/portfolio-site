@@ -29,6 +29,7 @@ function AboutPage() {
               <video
                 autoPlay
                 playsInline
+                preload="true"
                 loop
                 muted
                 className="w-full h-full object-cover object-center grayscale-50 drop-shadow-md"
