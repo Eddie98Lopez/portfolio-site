@@ -27,7 +27,7 @@ async function ContactPage() {
     <div>
       <Section>
         <SectionTitle>Contact</SectionTitle>
-        <SectionContent overlap={15}>
+        <SectionContent overlap={30}>
           <StaggerReveal preset="slower" className="mx-auto w-full flex flex-col gap-6">
             {/* <div className="relative mx-auto w-full max-w-150 min-w-120 aspect-5/2">
               <Image
@@ -38,12 +38,15 @@ async function ContactPage() {
                 className="drop-shadow-lg object-cover drop-shadow-black/30 dark:drop-shadow-black/70 dark:drop-shadow-xl"
               />
             </div> */}
-            <h3 className="text-display-small max-w-2xl mx-auto text-center">Get in touch</h3>
+            <h3 className="text-display-small max-w-2xl mx-auto text-center">
+              Let's build it the way you designed it.
+            </h3>
             <p className="text-headline text-center">Call me, beep me, if you wanna reach me.</p>
             <p className="mx-auto  max-w-2xl text-center">
-              I'm looking for my next role, full-time, part-time, or contract, on a team that needs
-              someone who can design the brand and build the interface. Email is the fastest way to
-              reach me.
+              I partner with agencies and art directors on custom web builds, from co-facilitated
+              technical discovery to CMS handoff and client training. If you're sitting on a project
+              you can't staff, or a design you won't squeeze into a template, send me a note. Email
+              is the fastest way to reach me.
             </p>
             <div className="flex justify-center items-center flex-wrap gap-4">
               <div>

@@ -21,10 +21,7 @@ function AboutPage() {
       <Section>
         <SectionTitle>About Me</SectionTitle>
         <SectionContent overlap={50} className="container">
-          <StaggerReveal
-            preset="slower"
-            className="max-w-3xl text-center flex flex-col gap-6 mx-auto"
-          >
+          <StaggerReveal preset="slower" className="max-w-3xl  flex flex-col gap-10 mx-auto">
             <div className="bg-gray-200 aspect-16/9 max-w-xl w-full mx-auto border">
               <video
                 autoPlay
@@ -37,16 +34,20 @@ function AboutPage() {
                 <source src="/api/media/file/hero.mp4" type="video/mp4"></source>
               </video>
             </div>
-            <h2 className="text-display-small">I design Therefore I am</h2>
-            <p className="text-headline">Design engineer based in Fresno, CA.</p>
+            <h2 className="text-display-small text-center">Hi, I&apos;m Eddie.</h2>
+            <p className="text-headline text-center">Design engineer based in Fresno, CA.</p>
             <p>
-              I studied illustration. Then, in 2020, I watched a startup agency build every site on
-              WordPress themes and decided I wanted real control. So I learned to code. Since then
-              I've designed for a print shop, gone from graphic designer to web developer at a
-              marketing agency, and interned as a software engineer at Cultivated here in Fresno.
-              The stack grew with me: React, Next.js, Tailwind, Payload CMS, Supabase, Stripe,
-              Docker. Now I do both at once: I take a brand and build the component system a team
-              can keep growing. Off the clock, I'm on a Sierra trail or in a Barnes & Noble.
+              I started out studying illustration. In 2020 I watched a startup agency build every
+              site from a WordPress theme, and I wanted more control than that, so I learned to
+              code. Since then I&apos;ve designed for a print shop, worked my way from graphic
+              designer to web developer at a marketing agency, and interned as a software engineer
+              at Cultivated here in Fresno.
+            </p>
+            <p>
+              These days I work in React, Next.js, Tailwind, Payload CMS, Supabase, Stripe, and
+              Docker. The part I like most is where design and code meet: taking a brand and turning
+              it into a component system a team can keep building on. When I&apos;m not working,
+              I&apos;m usually on a Sierra trail or in a Barnes &amp; Noble.
             </p>
           </StaggerReveal>
         </SectionContent>
